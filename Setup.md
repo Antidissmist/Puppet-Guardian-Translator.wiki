@@ -11,7 +11,7 @@ Get the [Tampermonkey](https://www.tampermonkey.net/) browser extension. Tamperm
 
 - Find "Import from URL", and paste in the script's url: 
 
-```https://github.com/Antidissmist/Puppet-Guardian-Translator/blob/main/userscript.js```
+```https://raw.githubusercontent.com/Antidissmist/Puppet-Guardian-Translator/refs/heads/main/userscript.js```
 
 <img width="500" alt="importurl" src="https://github.com/user-attachments/assets/f6f3bff0-c543-4b96-97e5-7a7b4f2dcbec" />
 
