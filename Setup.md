@@ -43,6 +43,10 @@ Here is what you need to do, following along that guide, until "Enabling the API
 
 ### 2. Enable billing
 
+Google Cloud allows you to setup a Budget to alert you if it starts to charge you money:
+- https://cloud.google.com/billing/docs/how-to/budgets#add-new-budget
+- https://console.cloud.google.com/billing/budgets
+
 ### 3​. Enable the Cloud Translation API
 
 ### 4. Get your API key:
