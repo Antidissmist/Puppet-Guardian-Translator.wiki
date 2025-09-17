@@ -1,5 +1,3 @@
-# Setup
-
 ## 1. Get Tampermonkey
 Get the [Tampermonkey](https://www.tampermonkey.net/) browser extension. Tampermonkey is an extension that allows you to run custom scripts on certain websites. This one only runs on the Puppet Guardian website to replace text.
 ## 2. Install the script
